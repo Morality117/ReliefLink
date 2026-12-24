@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Admin Dashboard – ReliefLink</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="dashboard.css">
   </head>
   <body>
@@ -450,6 +453,122 @@
           if (document.visibilityState === "visible") load();
         }, 15000);
       }
+    </script>
+    <!-- STAGE 2 PRESENTATION-ONLY KPI COUNTER -->
+    <script data-rl-motion="counters">
+      (function () {
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const stats = document.querySelectorAll(".stat strong[id^='count-']");
+        if (!stats.length || !("MutationObserver" in window)) return;
+
+        stats.forEach((el) => {
+          let current = parseInt(el.textContent.trim(), 10);
+          if (Number.isNaN(current)) current = 0;
+          let rafId = null;
+          let writing = false;
+
+          const animateTo = (target) => {
+            if (rafId) cancelAnimationFrame(rafId);
+            const start = current;
+            if (start === target) return;
+            const duration = 420;
+            const t0 = performance.now();
+            const step = (now) => {
+              const p = Math.min(1, (now - t0) / duration);
+              const eased = 1 - Math.pow(1 - p, 3);
+              const val = Math.round(start + (target - start) * eased);
+              writing = true;
+              el.textContent = String(val);
+              current = val;
+              writing = false;
+              if (p < 1) {
+                rafId = requestAnimationFrame(step);
+              } else {
+                rafId = null;
+                writing = true;
+                el.textContent = String(target);
+                current = target;
+                writing = false;
+              }
+            };
+            rafId = requestAnimationFrame(step);
+          };
+
+          const obs = new MutationObserver(() => {
+            if (writing) return;
+            const raw = el.textContent.trim();
+            if (!/^-?\d+$/.test(raw)) return;
+            const target = parseInt(raw, 10);
+            if (target !== current) animateTo(target);
+          });
+          obs.observe(el, { childList: true, characterData: true, subtree: true });
+        });
+      })();
+    </script>
+
+    <!-- PRESENTATION-ONLY MODAL SCROLL LOCK -->
+    <script data-rl-motion="scroll-lock">
+      (function () {
+        const backdrops = Array.from(document.querySelectorAll(".modal-backdrop"));
+        if (!backdrops.length) return;
+
+        let locked = false;
+        let savedPaddingRight = "";
+
+        function anyOpen() {
+          return backdrops.some((el) => {
+            if (el.hidden) return false;
+            return window.getComputedStyle(el).display !== "none";
+          });
+        }
+
+        function preventBackdropScroll(e) {
+          const modal = e.target && e.target.closest ? e.target.closest(".modal") : null;
+          if (!modal) {
+            e.preventDefault();
+            return;
+          }
+          if (modal.scrollHeight <= modal.clientHeight) {
+            e.preventDefault();
+          }
+        }
+
+        function syncScrollLock() {
+          const shouldLock = anyOpen();
+          if (shouldLock === locked) return;
+          locked = shouldLock;
+
+          const html = document.documentElement;
+          const body = document.body;
+          if (locked) {
+            const scrollbarWidth = window.innerWidth - html.clientWidth;
+            savedPaddingRight = body.style.paddingRight;
+            if (scrollbarWidth > 0) {
+              body.style.paddingRight = scrollbarWidth + "px";
+            }
+            html.classList.add("rl-modal-open");
+            body.classList.add("rl-modal-open");
+            backdrops.forEach((el) => {
+              el.addEventListener("wheel", preventBackdropScroll, { passive: false });
+              el.addEventListener("touchmove", preventBackdropScroll, { passive: false });
+            });
+          } else {
+            html.classList.remove("rl-modal-open");
+            body.classList.remove("rl-modal-open");
+            body.style.paddingRight = savedPaddingRight;
+            backdrops.forEach((el) => {
+              el.removeEventListener("wheel", preventBackdropScroll);
+              el.removeEventListener("touchmove", preventBackdropScroll);
+            });
+          }
+        }
+
+        const mo = new MutationObserver(syncScrollLock);
+        backdrops.forEach((el) => {
+          mo.observe(el, { attributes: true, attributeFilter: ["style", "class", "hidden"] });
+        });
+        syncScrollLock();
+      })();
     </script>
   </body>
 </html>
