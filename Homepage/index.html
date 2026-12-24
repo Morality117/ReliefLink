@@ -1,4 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ReliefLink – Connect, Coordinate, Save Lives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <script>
+      window.va = window.va || function () {
+        (window.vaq = window.vaq || []).push(arguments);
+      };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+  <body>
 
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <a class="brand" href="index.html">Relief<span>Link</span></a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#lifecycle">Lifecycle</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn outline" href="../LoginSignupPage/login.html">Log In</a>
+        <a class="btn primary" href="../LoginSignupPage/signup.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">Disaster Assistance &amp; Volunteer Coordination</div>
+          <h1>Together for a<br>Safer Tomorrow</h1>
+          <p>
+            ReliefLink is a disaster response coordination platform connecting citizens who need
+            urgent help with verified volunteers and administrators through location-based requests,
+            structured status tracking, and real-time chat.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn accent" href="../LoginSignupPage/signup.html">I need help</a>
+            <a class="btn outline" href="../LoginSignupPage/login.html">Volunteer log in</a>
+          </div>
+          <div class="hero-meta-row">
+            <span>Emergency requests</span>
+            <span>Coordinator verification</span>
+            <span>Maps &amp; live chat</span>
+          </div>
+          <small>Already have an account? <a href="../LoginSignupPage/login.html">Log in</a></small>
+        </div>
+        <div class="hero-visual">
+          <img draggable="false" loading="eager" decoding="async" fetchpriority="high" src="./assets/hero-relief.jpg" alt="Volunteers coordinating disaster relief on a digital map and assisting families">
+        </div>
+      </div>
+    </header>
+
+    <!-- EMERGENCY STRIP -->
+    <div class="emergency">
+      In immediate danger? Call emergency services first:
+      <a href="tel:112">112</a> <a href="tel:108">108 (Ambulance)</a> <a href="tel:101">101 (Fire)</a>
+    </div>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <h2>Platform capabilities</h2>
+      <p class="lead">Built to help citizens, volunteers, and coordinators stay aligned during emergencies.</p>
+      <div class="grid features-grid">
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4" stroke="#f7931e" stroke-width="2.4"/><circle cx="12" cy="16" r="1" fill="#f7931e" stroke="none"/></svg></div>
+          <h3>Emergency assistance requests</h3>
+          <p>Submit structured requests with urgency, headcount, and details so coordinators can review quickly.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v6c0 5 3.4 8.7 8 9.9 4.6-1.2 8-4.9 8-9.9V7l-8-5z"/><path d="M12 8v6M9 11h6" stroke="#f7931e" stroke-width="2.2"/></svg></div>
+          <h3>Rescue coordination</h3>
+          <p>Flag urgent rescue and evacuation needs alongside location coordinates for faster responder routing.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S6 9.5 6 14a6 6 0 0 0 12 0c0-4.5-6-11.3-6-11.3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5" stroke="#f7931e" stroke-width="2.1"/></svg></div>
+          <h3>Food &amp; water assistance</h3>
+          <p>Request emergency food rations and safe drinking water, specifying quantities and household size.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V4h8v2" /><path d="M12 10v6M9 13h6" stroke="#f7931e" stroke-width="2.2"/></svg></div>
+          <h3>Medical assistance requests</h3>
+          <p>Log urgent medical aid or essential care needs so coordinators can match qualified support nearby.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 9l2 2 4-4" stroke="#f7931e" stroke-width="2.2"/></svg></div>
+          <h3>Volunteer registration &amp; coordination</h3>
+          <p>Prospective volunteers apply online; administrators approve accounts and assign verified tasks.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6" stroke="#f7931e" stroke-width="2.2"/></svg></div>
+          <h3>Location-based assistance</h3>
+          <p>Use your device location or drop a pin on the interactive map so assigned volunteers can find you.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 14v-3M12 14V8M16 14v-5" stroke="#f7931e" stroke-width="2.2"/></svg></div>
+          <h3>Request tracking</h3>
+          <p>Follow every request from submission through verification, assignment, active progress, and resolution.</p>
+        </div>
+        <div class="box">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5" stroke="#f7931e"/></svg></div>
+          <h3>Live chat</h3>
+          <p>Communicate directly with assigned participants in real time to share updates and coordinate arrival.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section alt" id="how">
+      <div class="inner">
+        <h2>How ReliefLink works</h2>
+        <p class="lead">A clear five-step workflow connecting people in need with verified coordinators and volunteers.</p>
+
+        <div class="workflow-row">
+          <div class="workflow-card">
+            <div class="step-number">1</div>
+            <h3>Citizens submit requests</h3>
+            <p>Choose a category, describe urgency and people affected, and attach a location pin.</p>
+          </div>
+          <div class="workflow-card">
+            <div class="step-number">2</div>
+            <h3>Admins review &amp; verify</h3>
+            <p>Coordinators check incoming requests for clarity, priority, and location accuracy.</p>
+          </div>
+          <div class="workflow-card">
+            <div class="step-number">3</div>
+            <h3>Volunteers are assigned</h3>
+            <p>Verified requests are assigned to available volunteers with the right capacity.</p>
+          </div>
+          <div class="workflow-card">
+            <div class="step-number">4</div>
+            <h3>Assistance progresses</h3>
+            <p>Assigned participants coordinate via chat and update status as support moves forward.</p>
+          </div>
+          <div class="workflow-card">
+            <div class="step-number">5</div>
+            <h3>Requests are resolved</h3>
+            <p>Once assistance is completed, the request is marked resolved inside the dashboard.</p>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h3>If you need help</h3>
+            <div class="box"><div class="step-number">1</div><p>Sign up as someone who needs help.</p></div>
+            <br>
+            <div class="box"><div class="step-number">2</div><p>Send a request with your location and what you need.</p></div>
+            <br>
+            <div class="box"><div class="step-number">3</div><p>A volunteer is assigned or accepts, and you chat to coordinate.</p></div>
+          </div>
+          <div>
+            <h3>If you want to help</h3>
+            <div class="box"><div class="step-number">1</div><p>Get your volunteer account from an admin and log in.</p></div>
+            <br>
+            <div class="box"><div class="step-number">2</div><p>Admins verify incoming requests and assign tasks directly to available volunteers.</p></div>
+            <br>
+            <div class="box"><div class="step-number">3</div><p>View your assigned tasks on the map, update progress, and chat with the citizen.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST LIFECYCLE -->
+    <section class="section" id="lifecycle">
+      <h2>Request lifecycle</h2>
+      <p class="lead">Every assistance request moves through clear, visible status stages across role dashboards.</p>
+      <div class="lifecycle-track">
+        <div class="lifecycle-step">
+          <span class="lifecycle-badge pending">Pending</span>
+          <p>Request submitted by a citizen and awaiting coordinator review.</p>
+        </div>
+        <div class="lifecycle-step">
+          <span class="lifecycle-badge verified">Verified</span>
+          <p>Reviewed by an administrator and confirmed ready for assignment.</p>
+        </div>
+        <div class="lifecycle-step">
+          <span class="lifecycle-badge assigned">Assigned</span>
+          <p>Matched with a volunteer so direct coordination can begin.</p>
+        </div>
+        <div class="lifecycle-step">
+          <span class="lifecycle-badge inprogress">In Progress</span>
+          <p>Assistance is actively underway with updates shared in chat.</p>
+        </div>
+        <div class="lifecycle-step">
+          <span class="lifecycle-badge resolved">Resolved</span>
+          <p>Support is complete and the request record is closed.</p>
+        </div>
+      </div>
+      <p class="lifecycle-note">
+        Status updates are managed manually by coordinators and assigned volunteers as work proceeds.
+        Progression depends on verification and local volunteer availability, and response times are not guaranteed.
+      </p>
+    </section>
+
+    <!-- WHO IT'S FOR / ROLES -->
+    <section class="section alt" id="join">
+      <div class="inner">
+        <h2>Roles &amp; how to participate</h2>
+        <p class="lead">ReliefLink brings three focused roles together in one coordinated workspace.</p>
+
+        <div class="roles-summary">
+          <div class="role-pill-card">
+            <h3>Citizens</h3>
+            <p>Submit assistance requests for rescue, food, water, medical aid, or other supplies, share your location, track status, and message assigned volunteers.</p>
+          </div>
+          <div class="role-pill-card">
+            <h3>Volunteers</h3>
+            <p>Use an admin-approved account to view assigned requests on the map, update progress through each stage, and coordinate directly with citizens via chat.</p>
+          </div>
+          <div class="role-pill-card">
+            <h3>Administrators</h3>
+            <p>Review and verify incoming requests, manage volunteer applications and accounts, assign tasks to available volunteers, and oversee active operations.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="box role-box">
+            <img draggable="false" loading="lazy" decoding="async" class="role-img" src="./assets/citizen-help.jpg" alt="Citizen sending a help request and location pin from their phone">
+            <h3>I need help</h3>
+            <p>Request food, water, medical help, rescue, or shelter.</p>
+            <a class="btn accent" href="../LoginSignupPage/signup.html">Sign up for help</a>
+          </div>
+          <div class="box role-box">
+            <img draggable="false" loading="lazy" decoding="async" class="role-img" src="./assets/volunteer-team.jpg" alt="ReliefLink volunteers organizing food, water, and medical supplies">
+            <h3>I want to help</h3>
+            <p>Volunteer accounts are set up by an admin. Once you have yours, log in to see who needs help.</p>
+            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px;">
+              <a class="btn primary" style="margin-top:0;" href="../LoginSignupPage/login.html">Volunteer log in</a>
+              <button type="button" class="btn outline" style="margin-top:0;" id="open-apply-btn">Apply to volunteer</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <p class="lead">Quick answers to common questions.</p>
+      <div class="faq">
+        <details>
+          <summary>Does ReliefLink replace emergency services?</summary>
+          <p>No. If your life is in immediate danger, call 112 or the relevant emergency number first. ReliefLink helps coordinate extra support from volunteers.</p>
+        </details>
+        <details>
+          <summary>How do I request help?</summary>
+          <p>Create an account as someone who needs help, then press "Request Help" on your dashboard. Choose what you need, add your location, and send it.</p>
+        </details>
+        <details>
+          <summary>How do I become a volunteer?</summary>
+          <p>Volunteer accounts are created by an admin. Once you have one, log in to see open requests and accept the ones you can take.</p>
+        </details>
+        <details>
+          <summary>Who can see my location?</summary>
+          <p>Your location is attached to your request so volunteers and coordinators can find you. Only share it when you are asking for help.</p>
+        </details>
+        <details>
+          <summary>Can I chat with volunteers?</summary>
+          <p>Yes. When a volunteer is assigned to or accepts your request, a real-time chat opens where you can message each other and share locations.</p>
+        </details>
+        <details>
+          <summary>Does it cost anything?</summary>
+          <p>Using ReliefLink is completely free—we never charge platform fees, commissions, or volunteer coordination fees. Emergency rescue and donated relief supplies are provided at no cost. However, if you request specific store-bought items or prescription medicines that must be purchased on your behalf, you may be asked to reimburse the actual pharmacy or store receipt at cost (with zero markup), agreed upon upfront in chat.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA BAND -->
+    <section class="cta-band">
+      <div class="cta-band-inner">
+        <h2>Ready to coordinate or request assistance?</h2>
+        <p>Create a citizen account to submit a request, log in with an existing account, or apply to support your community as a verified volunteer.</p>
+        <div class="hero-buttons">
+          <a class="btn accent" href="../LoginSignupPage/signup.html">Create account</a>
+          <a class="btn outline" href="../LoginSignupPage/login.html">Log in</a>
+          <a class="btn outline" href="#join">Volunteer options</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a class="brand" href="https://relieflink-aid.vercel.app">Relief<span>Link</span></a>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#lifecycle">Lifecycle</a>
+        <a href="#faq">FAQ</a>
+        <a href="../LoginSignupPage/login.html">Log In</a>
+        <a href="../LoginSignupPage/signup.html">Sign Up</a>
+        <a href="#privacy" id="open-privacy">Privacy Policy</a>
+        <a href="#terms" id="open-terms">Terms of Service</a>
+      </div>
+      <p class="footer-tagline">
+        Connect • Coordinate • Save Lives
+        <button
+          type="button"
+          id="dev-easter-egg-btn"
+          class="dev-egg-trigger"
+          aria-label="A message from the developers"
+          aria-haspopup="dialog"
+          aria-controls="dev-egg-modal"
+          title="</>"
+        >&lt;/&gt;</button>
+      </p>
+    </footer>
+
+    
 <!-- DEVELOPER EASTER EGG MODAL -->
 <div
   class="modal-backdrop dev-egg-backdrop"
@@ -48,3 +362,433 @@
     </button>
   </div>
 </div>
+
+
+    <!-- APPLY TO VOLUNTEER MODAL -->
+    <div class="modal-backdrop" id="apply-modal">
+      <div class="modal">
+        <h3>Apply to Become a Volunteer</h3>
+        <p class="hint">Send your details to the ReliefLink admin team. Once approved, they will create your volunteer account.</p>
+        <form id="apply-form">
+          <input id="app-name" type="text" placeholder="Full name" required>
+          <input id="app-email" type="email" placeholder="Email address" required>
+          <input id="app-phone" type="tel" placeholder="Phone number" required>
+          <input id="app-skills" type="text" placeholder="Skills (e.g. First Aid, Rescue, Driving)">
+          <textarea id="app-message" placeholder="Tell the admin your area/city and availability..."></textarea>
+          <p class="modal-msg" id="apply-msg"></p>
+
+          <div id="apply-mailto-wrap" style="margin-bottom:10px;">
+            <a id="apply-mailto-link" class="btn outline" style="width:100%;text-align:center;" href="mailto:relieflink.support@gmail.com" target="_blank">
+              Or Email Admin Directly
+            </a>
+          </div>
+
+          <button type="submit" class="btn primary" style="width:100%;">Submit Application</button>
+          <button type="button" class="btn outline" id="apply-close" style="width:100%;margin-top:8px;">Close</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+    <script src="../js/api.js"></script>
+
+    <!-- VOLUNTEER APPLICATION SCRIPT -->
+    <script>
+      const ADMIN_EMAIL = "relieflink.support@gmail.com";
+
+      const applyModal = document.querySelector("#apply-modal");
+      const applyForm = document.querySelector("#apply-form");
+      const applyMsg = document.querySelector("#apply-msg");
+      const mailtoWrap = document.querySelector("#apply-mailto-wrap");
+      const mailtoLink = document.querySelector("#apply-mailto-link");
+
+      function updateMailtoLink() {
+        const name = document.querySelector("#app-name").value.trim();
+        const email = document.querySelector("#app-email").value.trim();
+        const phone = document.querySelector("#app-phone").value.trim();
+        const skills = document.querySelector("#app-skills").value.trim();
+        const message = document.querySelector("#app-message").value.trim();
+
+        const subject = encodeURIComponent(
+          "ReliefLink Volunteer Application" + (name ? ": " + name : "")
+        );
+
+        const body = encodeURIComponent(
+          "Name: " + name + "\n" +
+          "Email: " + email + "\n" +
+          "Phone: " + phone + "\n" +
+          "Skills: " + (skills || "None listed") + "\n" +
+          "Message: " + (message || "N/A")
+        );
+
+        // Always use the fixed admin email address.
+        mailtoLink.href = `mailto:${ADMIN_EMAIL}?subject=${subject}&body=${body}`;
+      }
+
+      // Update the email link whenever the applicant changes their details.
+      ["#app-name", "#app-email", "#app-phone", "#app-skills", "#app-message"].forEach((selector) => {
+        document.querySelector(selector).addEventListener("input", updateMailtoLink);
+      });
+
+      updateMailtoLink();
+
+      document.querySelector("#open-apply-btn").addEventListener("click", () => {
+        applyMsg.textContent = "";
+        applyMsg.className = "modal-msg";
+        mailtoWrap.hidden = false;
+        updateMailtoLink();
+        applyModal.style.display = "flex";
+      });
+
+      document.querySelector("#apply-close").addEventListener("click", () => {
+        applyModal.style.display = "none";
+      });
+
+      // Volunteer application submission.
+      applyForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        applyMsg.textContent = "";
+        applyMsg.className = "modal-msg";
+        updateMailtoLink();
+
+        const btn = applyForm.querySelector("button[type='submit']");
+        btn.disabled = true;
+        btn.textContent = "Submitting...";
+
+        const payload = {
+          full_name: document.querySelector("#app-name").value.trim(),
+          email: document.querySelector("#app-email").value.trim(),
+          phone: document.querySelector("#app-phone").value.trim(),
+          skills: document.querySelector("#app-skills").value
+            .split(",")
+            .map((s) => s.trim())
+            .filter(Boolean),
+          message: document.querySelector("#app-message").value.trim()
+        };
+
+        try {
+          const res = await api.submitVolunteerApplication(payload);
+
+          if (res && res.stored) {
+            applyForm.reset();
+            updateMailtoLink();
+
+            mailtoWrap.hidden = true;
+            applyMsg.className = "modal-msg ok";
+            applyMsg.textContent =
+              "Application submitted successfully! An admin will review it and reach out with your login details.";
+
+          } else {
+            updateMailtoLink();
+            mailtoWrap.hidden = false;
+
+            applyMsg.className = "modal-msg ok";
+            applyMsg.textContent =
+              "Your application could not be stored automatically. Click 'Or Email Admin Directly' below to send it to the admin.";
+          }
+
+        } catch (err) {
+          // Show the direct email option if the API fails.
+          updateMailtoLink();
+          mailtoWrap.hidden = false;
+
+          applyMsg.className = "modal-msg";
+          applyMsg.textContent =
+            "We couldn't submit your application automatically. You can email the admin directly using the link below.";
+
+          console.error("Volunteer application error:", err);
+        }
+
+        btn.disabled = false;
+        btn.textContent = "Submit Application";
+      });
+    </script>
+
+    <!-- PRIVACY POLICY MODAL -->
+    <div class="modal-backdrop" id="privacy-modal">
+      <div class="modal">
+        <h3>Privacy Policy</h3>
+        <p class="hint">Last updated: November 2026</p>
+        <div style="font-size:0.9rem;color:#3d4b66;line-height:1.6;">
+          <p><strong>Information We Collect:</strong> When you create an account or submit a help request on ReliefLink, we collect your name, email address, phone number, optional profile photo, request details, and the location coordinates you choose to share.</p>
+          <p><strong>How We Use Information:</strong> Your request details and location are shared only with authorized coordinators and assigned volunteers to deliver assistance and enable real-time chat via Nexconn.</p>
+          <p><strong>Data Storage &amp; Deletion:</strong> Account and request records are stored securely using Supabase. You can permanently delete your account and personal request data at any time from your Citizen or Volunteer dashboard.</p>
+          <p><strong>Contact:</strong> For privacy questions, email <a href="mailto:relieflink.support@gmail.com">relieflink.support@gmail.com</a>.</p>
+        </div>
+        <button type="button" class="btn primary" id="privacy-close" style="width:100%;margin-top:14px;">Close</button>
+      </div>
+    </div>
+
+    <!-- TERMS OF SERVICE MODAL -->
+    <div class="modal-backdrop" id="terms-modal">
+      <div class="modal">
+        <h3>Terms of Service</h3>
+        <p class="hint">Last updated: November 2026</p>
+        <div style="font-size:0.9rem;color:#3d4b66;line-height:1.6;">
+          <p><strong>Emergency Disclaimer:</strong> ReliefLink is a community volunteer-coordination platform and does <strong>not</strong> replace official emergency services. In immediate danger, always call 112, 108, 101, or 100 first.</p>
+          <p><strong>Acceptable Use:</strong> Users agree to provide accurate location and request details, refrain from submitting false or abusive requests, and communicate respectfully with volunteers and citizens.</p>
+          <p><strong>Volunteer Coordination:</strong> Volunteers act in good faith to assist nearby citizens. ReliefLink and its coordinators do not guarantee response times or availability.</p>
+          <p><strong>Contact:</strong> Questions about these terms can be sent to <a href="mailto:relieflink.support@gmail.com">relieflink.support@gmail.com</a>.</p>
+        </div>
+        <button type="button" class="btn primary" id="terms-close" style="width:100%;margin-top:14px;">Close</button>
+      </div>
+    </div>
+
+    <!-- PRIVACY AND TERMS SCRIPT -->
+    <script>
+      (function () {
+        const privModal = document.querySelector("#privacy-modal");
+        const termsModal = document.querySelector("#terms-modal");
+
+        document.querySelector("#open-privacy").addEventListener("click", (e) => {
+          e.preventDefault();
+          privModal.style.display = "flex";
+        });
+
+        document.querySelector("#open-terms").addEventListener("click", (e) => {
+          e.preventDefault();
+          termsModal.style.display = "flex";
+        });
+
+        document.querySelector("#privacy-close").addEventListener("click", () => {
+          privModal.style.display = "none";
+          if (location.hash === "#privacy") history.replaceState(null, "", location.pathname);
+        });
+
+        document.querySelector("#terms-close").addEventListener("click", () => {
+          termsModal.style.display = "none";
+          if (location.hash === "#terms") history.replaceState(null, "", location.pathname);
+        });
+
+        if (location.hash === "#privacy") privModal.style.display = "flex";
+        if (location.hash === "#terms") termsModal.style.display = "flex";
+      })();
+    </script>
+
+    <!-- STAGE 3 PERFORMANCE-OPTIMISED PRESENTATION MOTION -->
+    <script data-rl-motion="homepage">
+      (function () {
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const nav = document.querySelector(".nav");
+        const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+        const sectionTargets = navAnchors
+          .map((a) => document.querySelector(a.getAttribute("href")))
+          .filter(Boolean);
+
+        // Cache layout measurements outside scroll to avoid forced reflows
+        let maxScroll = 1;
+        let sectionTops = [];
+        let lastActiveId = "";
+        let lastScrolled = false;
+        let rafPending = false;
+        let resizeTimer = null;
+
+        function measureLayout() {
+          const doc = document.documentElement;
+          maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+          sectionTops = sectionTargets.map((sec) => ({
+            id: sec.id,
+            top: sec.offsetTop,
+          }));
+        }
+
+        function updateOnFrame() {
+          rafPending = false;
+          const y = window.scrollY;
+          const progress = Math.min(1, Math.max(0, y / maxScroll));
+
+          if (nav) {
+            nav.style.setProperty("--rl-scroll-progress", progress.toFixed(4));
+            const isScrolled = y > 12;
+            if (isScrolled !== lastScrolled) {
+              nav.classList.toggle("scrolled", isScrolled);
+              lastScrolled = isScrolled;
+            }
+          }
+
+          let activeId = "";
+          const offset = y + 140;
+          for (let i = 0; i < sectionTops.length; i++) {
+            if (sectionTops[i].top <= offset) activeId = sectionTops[i].id;
+          }
+          if (activeId !== lastActiveId) {
+            lastActiveId = activeId;
+            for (let i = 0; i < navAnchors.length; i++) {
+              const a = navAnchors[i];
+              a.classList.toggle("active", a.getAttribute("href") === "#" + activeId);
+            }
+          }
+        }
+
+        function onScroll() {
+          if (rafPending) return;
+          rafPending = true;
+          window.requestAnimationFrame(updateOnFrame);
+        }
+
+        function onResize() {
+          window.clearTimeout(resizeTimer);
+          resizeTimer = window.setTimeout(() => {
+            measureLayout();
+            onScroll();
+          }, 120);
+        }
+
+        measureLayout();
+        updateOnFrame();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onResize, { passive: true });
+        window.addEventListener("load", () => {
+          measureLayout();
+          updateOnFrame();
+        }, { once: true });
+
+        // Staggered scroll reveals with automatic observer disconnect
+        if (!("IntersectionObserver" in window)) return;
+        const groups = [
+          [".section h2, .section .lead", 50],
+          [".features-grid .box", 45],
+          [".workflow-card", 50],
+          [".lifecycle-step", 50],
+          [".role-pill-card", 60],
+          [".two-col .box", 60],
+          [".role-box", 70],
+          [".faq details", 40],
+          [".cta-band-inner", 0],
+        ];
+        const items = [];
+        groups.forEach(([sel, step]) => {
+          document.querySelectorAll(sel).forEach((el, idx) => {
+            el.setAttribute("data-rl-reveal", "");
+            el.style.setProperty("--rl-delay", (idx % 4) * step + "ms");
+            items.push(el);
+          });
+        });
+
+        let remaining = items.length;
+        if (!remaining) return;
+
+        document.documentElement.classList.add("rl-reveal-ready");
+        const io = new IntersectionObserver(
+          (entries) => {
+            for (let i = 0; i < entries.length; i++) {
+              const entry = entries[i];
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add("rl-visible");
+              io.unobserve(entry.target);
+              remaining--;
+              if (remaining <= 0) {
+                io.disconnect();
+                break;
+              }
+            }
+          },
+          { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
+        );
+        items.forEach((el) => io.observe(el));
+      })();
+    </script>
+
+    <!-- PRESENTATION-ONLY MODAL SCROLL LOCK -->
+    <script data-rl-motion="scroll-lock">
+      (function () {
+        const backdrops = Array.from(document.querySelectorAll(".modal-backdrop"));
+        if (!backdrops.length) return;
+
+        let locked = false;
+        let savedPaddingRight = "";
+
+        function anyOpen() {
+          return backdrops.some((el) => {
+            if (el.hidden) return false;
+            return window.getComputedStyle(el).display !== "none";
+          });
+        }
+
+        function preventBackdropScroll(e) {
+          const modal = e.target && e.target.closest ? e.target.closest(".modal") : null;
+          if (!modal) {
+            e.preventDefault();
+            return;
+          }
+          if (modal.scrollHeight <= modal.clientHeight) {
+            e.preventDefault();
+          }
+        }
+
+        function syncScrollLock() {
+          const shouldLock = anyOpen();
+          if (shouldLock === locked) return;
+          locked = shouldLock;
+
+          const html = document.documentElement;
+          const body = document.body;
+          if (locked) {
+            const scrollbarWidth = window.innerWidth - html.clientWidth;
+            savedPaddingRight = body.style.paddingRight;
+            if (scrollbarWidth > 0) {
+              body.style.paddingRight = scrollbarWidth + "px";
+            }
+            html.classList.add("rl-modal-open");
+            body.classList.add("rl-modal-open");
+            backdrops.forEach((el) => {
+              el.addEventListener("wheel", preventBackdropScroll, { passive: false });
+              el.addEventListener("touchmove", preventBackdropScroll, { passive: false });
+            });
+          } else {
+            html.classList.remove("rl-modal-open");
+            body.classList.remove("rl-modal-open");
+            body.style.paddingRight = savedPaddingRight;
+            backdrops.forEach((el) => {
+              el.removeEventListener("wheel", preventBackdropScroll);
+              el.removeEventListener("touchmove", preventBackdropScroll);
+            });
+          }
+        }
+
+        const mo = new MutationObserver(syncScrollLock);
+        backdrops.forEach((el) => {
+          mo.observe(el, { attributes: true, attributeFilter: ["style", "class", "hidden"] });
+        });
+        syncScrollLock();
+      })();
+    </script>
+
+    <!-- DEVELOPER EASTER EGG SCRIPT -->
+    <script>
+      (function () {
+        const trigger = document.getElementById("dev-easter-egg-btn");
+        const modal = document.getElementById("dev-egg-modal");
+        const closeBtn = document.getElementById("dev-egg-close");
+        if (!trigger || !modal || !closeBtn) return;
+
+        function openModal() {
+          modal.style.display = "flex";
+          modal.setAttribute("aria-hidden", "false");
+          closeBtn.focus();
+        }
+
+        function closeModal() {
+          modal.style.display = "none";
+          modal.setAttribute("aria-hidden", "true");
+          trigger.focus();
+        }
+
+        trigger.addEventListener("click", openModal);
+        closeBtn.addEventListener("click", closeModal);
+
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) closeModal();
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && modal.getAttribute("aria-hidden") === "false") {
+            closeModal();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
